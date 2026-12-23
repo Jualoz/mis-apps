@@ -36,9 +36,9 @@
   },
   "com.buzonpqrs.app": {
     "app": "Buzón PQRS",
-    "versionCode": 1,
-    "versionName": "1.0",
-    "url": "https://github.com/Jualoz/mis-apps/releases/download/buzonpqrs-v1/BuzonPQRS.apk",
-    "notes": "Primera versión: cada persona tiene su buzón, recibe peticiones, quejas, reclamos y sugerencias de varias personas y también les escribe a ellas."
+    "versionCode": 2,
+    "versionName": "1.1",
+    "url": "https://github.com/Jualoz/mis-apps/releases/download/buzonpqrs-v2/BuzonPQRS.apk",
+    "notes": "Versión 1.1: buzones grupales. Crea un grupo, elige a las personas y todos ven las PQRS, responden y siguen cómo van. Además, lo que no se entrega se vuelve a enviar solo. Para usar grupos, todos deben actualizar."
   }
 }
