@@ -33,5 +33,12 @@
     "versionName": "1.1",
     "url": "https://github.com/Jualoz/mis-apps/releases/download/garabatos-v2/Garabatos.apk",
     "notes": "Versión 1.1: escribe textos con 3 tipos de letra, pega stickers, lápiz neón y manda reacciones animadas (corazones, besos, flores...) que aparecen en la pantalla del otro."
+  },
+  "com.buzonpqrs.app": {
+    "app": "Buzón PQRS",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "url": "https://github.com/Jualoz/mis-apps/releases/download/buzonpqrs-v1/BuzonPQRS.apk",
+    "notes": "Primera versión: cada persona tiene su buzón, recibe peticiones, quejas, reclamos y sugerencias de varias personas y también les escribe a ellas."
   }
 }
