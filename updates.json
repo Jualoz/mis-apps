@@ -1,10 +1,10 @@
 {
   "com.mibolsillo.app": {
     "app": "Mi Bolsillo",
-    "versionCode": 9,
-    "versionName": "3.0",
-    "url": "https://github.com/Jualoz/mis-apps/releases/download/mibolsillo-v9/MiBolsillo.apk",
-    "notes": "Presupuestos con gráficas y gastos fijos, anotar con una frase (Ropa 20k crédito), leer facturas y capturas con una foto, y nuevo icono y colores."
+    "versionCode": 10,
+    "versionName": "3.0.1",
+    "url": "https://github.com/Jualoz/mis-apps/releases/download/mibolsillo-v10/MiBolsillo.apk",
+    "notes": "Corrige la lectura de facturas y capturas, que fallaba siempre. Si algo falla, ahora la app muestra la causa."
   },
   "com.deslizafotos.app": {
     "app": "Desliza Fotos",
